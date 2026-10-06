@@ -92,3 +92,7 @@ The generator lives outside the zip at `/workspace/spanish-fork-build/` (`python
 - Removed home-hero **stat-row** (big dual "14" counts for services / neighborhoods) and neighborhood-page **figures** stats strip (big 14 / 14 / 1). No empty layout holes left.
 - Kept cream **roof types** strip (asphalt / metal / tile / flat / TPO) on the home page.
 - Trust strip ("Leaks are all we do", etc.) kept — condensed from customer about.md, not invented fluff.
+
+## Images
+
+Status: all 22 images installed (WebP q80, Spanish Fork UT GPS metadata). See IMAGES_NEEDED.md and /workspace/spanish-fork-IMAGES-src/MAPPING.md.
