@@ -64,7 +64,7 @@
 
 - **Home**: hero + call card -> promise bar -> feature (Signs) -> service spotlight cards + numbered link grid -> roof-type strip -> reasons grid (Spanish Fork weather) -> dark list (What to do while you wait) -> feature (Repair or replace) -> process steps -> photo callout -> neighbourhood map -> FAQ -> call banner -> contact.
 - **Service pages**: page hero with breadcrumbs -> markdown sections mapped by shape (bold-lead lists -> reasons grid / dark list; numbered steps or 'How we repair/find' -> process steps; 'Signs' lists -> warning photo band; prose -> feature split / photo rows; link lists -> dark list) -> FAQ -> related services -> call banner -> contact.
-- **Neighborhood pages**: hero with area card -> figures strip -> first section -> dark 14-service tile index -> remaining sections (drop-cap story, rows, signs) -> coverage map -> other neighborhoods -> local FAQ -> photo CTA -> area contact.
+- **Neighborhood pages**: hero with area card -> first section -> dark 14-service tile index -> remaining sections (drop-cap story, rows, signs) -> coverage map -> other neighborhoods -> local FAQ -> photo CTA -> area contact.
 - **Services / Service areas / About / Contact / Cost / Privacy / Terms**: page hero + the same section components (the cost guide adds the price table; legal pages use a short hero and a single text column).
 
 ## v2 revision (October 6, 2026)
@@ -85,3 +85,10 @@
 ## Regenerating
 
 The generator lives outside the zip at `/workspace/spanish-fork-build/` (`python3 run.py`). It re-reads `/workspace/spanish-fork-content/` and rebuilds this folder from scratch.
+
+## v4 content cleanup (October 7, 2026)
+
+- Removed invented brand sign-off tagline (leaks-only claim) from microcopy; sign-off now reads "Spanish Fork, UT".
+- Removed home-hero **stat-row** (big dual "14" counts for services / neighborhoods) and neighborhood-page **figures** stats strip (big 14 / 14 / 1). No empty layout holes left.
+- Kept cream **roof types** strip (asphalt / metal / tile / flat / TPO) on the home page.
+- Trust strip ("Leaks are all we do", etc.) kept — condensed from customer about.md, not invented fluff.
