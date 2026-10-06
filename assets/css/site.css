@@ -926,41 +926,6 @@ body.no-scroll { overflow: hidden; }
   .link-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Roof types strip */
-.rooftypes {
-  padding: 25px 0;
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
-  background: var(--cream);
-}
-.rooftypes__inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-.rooftypes__inner > p {
-  max-width: 150px;
-  margin: 0;
-  color: var(--grey);
-  font-size: 0.76rem;
-  font-weight: 600;
-  line-height: 1.35;
-  text-transform: uppercase;
-}
-.rooftypes__inner > div {
-  display: flex;
-  flex: 1 1 0%;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  color: var(--grey);
-  font-family: var(--f-head);
-  font-size: 0.9rem;
-  font-weight: 800;
-}
-@media (max-width: 860px) {
-  .rooftypes__inner { flex-direction: column; align-items: flex-start; }
-  .rooftypes__inner > div { width: 100%; flex-wrap: wrap; }
-}
-@media (max-width: 620px) {
-  .rooftypes__inner > div { gap: 12px 26px; }
-}
 
 /* Reasons: bordered grid of numbered points */
 .reason-grid {

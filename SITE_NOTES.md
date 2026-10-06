@@ -62,7 +62,7 @@
 
 ## Page layouts
 
-- **Home**: hero + call card -> promise bar -> feature (Signs) -> service spotlight cards + numbered link grid -> roof-type strip -> reasons grid (Spanish Fork weather) -> dark list (What to do while you wait) -> feature (Repair or replace) -> process steps -> photo callout -> neighbourhood map -> FAQ -> call banner -> contact.
+- **Home**: hero + call card -> promise bar -> feature (Signs) -> service spotlight cards + numbered link grid -> reasons grid (Spanish Fork weather) -> dark list (What to do while you wait) -> feature (Repair or replace) -> process steps -> photo callout -> neighbourhood map -> FAQ -> call banner -> contact.
 - **Service pages**: page hero with breadcrumbs -> markdown sections mapped by shape (bold-lead lists -> reasons grid / dark list; numbered steps or 'How we repair/find' -> process steps; 'Signs' lists -> warning photo band; prose -> feature split / photo rows; link lists -> dark list) -> FAQ -> related services -> call banner -> contact.
 - **Neighborhood pages**: hero with area card -> first section -> dark 14-service tile index -> remaining sections (drop-cap story, rows, signs) -> coverage map -> other neighborhoods -> local FAQ -> photo CTA -> area contact.
 - **Services / Service areas / About / Contact / Cost / Privacy / Terms**: page hero + the same section components (the cost guide adds the price table; legal pages use a short hero and a single text column).
