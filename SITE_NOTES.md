@@ -3,15 +3,15 @@
 | Item | Value |
 |---|---|
 | Business name | **Roof Leak Pros** |
-| Phone (display) | **(801) 426-8831** |
-| Phone (links) | `tel:+18014268831` (every call button, nav, sticky button, footer) |
+| Phone (display) | **(385) 337-3183** |
+| Phone (links) | `tel:+13853373183` (every call button, nav, sticky button, footer) |
 | Service area | Spanish Fork, UT only (14 neighborhoods) |
 | Pages | 36 (one per markdown file in `spanish-fork-content/`) |
 | Design | Own stylesheet `assets/css/site.css` (DM Sans + Manrope; cream #fffdf8, sand #f3efe5, night #17150f) with a **violet** accent: main #6d28d9, deep #5b21b6, glow/on-dark #a78bfa, wash #ede9fe, soft #c4b5fd (rgb 109, 40, 217). |
 
 ## Placeholder decisions (please confirm)
 
-- `{{PHONE}}` -> (801) 426-8831 everywhere (170 occurrences in the source markdown).
+- `{{PHONE}}` -> (385) 337-3183 everywhere (170 occurrences in the source markdown).
 - `{{DATE}}` (Privacy Policy, Terms) -> **October 6, 2026** (build date). Update if a different effective date is wanted.
 - `{{HOURS}}` (Contact page) had no value supplied. Used neutral copy: *"Call any day for current availability. Active leaks are handled first."* (also shown in the footer and contact blocks). **Replace with real hours when known.**
 - No street address, email, license number, reviews, star ratings, years in business, or response-time promises were invented. Typical contractor-site extras ("24/7", "licensed & insured", arrival-time promises, partner-brand logos, social links, newsletter form, Google Map embed) were left out because the customer content does not support them (and the Privacy Policy says the site has no forms).
@@ -71,7 +71,7 @@
 
 - **Purple accent** replaces the orange everywhere: main `#6d28d9`, dark `#5b21b6`, bright / on-dark `#a78bfa`, tint `#ede9fe`, light `#c4b5fd`, rgb `109, 40, 217`. Image placeholders (purple stripes), map pins/roads, favicon and shadows were re-coloured too.
 - **Contrast (WCAG AA)**: muted grey darkened to `#5f5b52`; greys and accents on dark bands lightened (`#bdb6a9`, `#a78bfa`, `#c4b5fd`); purple bands use white / `#ede9fe` text only; map water label darkened. Checked automatically on all 36 pages at 1440 / 1024 / 768 / 390 / 360 px (0 failures).
-- **Phone number**: every visible `(801) 426-8831` is wrapped in `<span class="no-wrap">` by the generator; buttons never wrap and shrink their padding on very small screens. The mobile menu now ends with a call block and the sticky mobile button shows the number.
+- **Phone number**: every visible `(385) 337-3183` is wrapped in `<span class="no-wrap">` by the generator; buttons never wrap and shrink their padding on very small screens. The mobile menu now ends with a call block and the sticky mobile button shows the number.
 - **Body text** 16px -> 17.5px (line-height 1.7); card / list / FAQ / footer text raised to roughly 15-17px; headings unchanged except long hero headlines on phones, which are scaled down so words like "Neighborhoods" fit.
 - **Layout**: card grids are balanced (incomplete last rows stretch across the row; odd-count link lists end with a "Not sure which repair you need?" call cell or an "All Spanish Fork service areas" cell); 4-item roof-type grid is 4 columns; 5-item grids are 3 + 2; equal-height cells with "View details" pinned to the bottom; double padding between two same-colour sections removed; stray divider lines in image rows removed; about-block images match the copy height; FAQ answers no longer clipped; price table stacks on phones; legal hero shortened; contact page no longer repeats the phone number as a paragraph and gets its own call button.
 
